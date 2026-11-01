@@ -1,7 +1,8 @@
 # Dr. Subhasish Das — Academic Portfolio (multi-page + blog)
 
 Static HTML/CSS/JS. No build tools needed — open `index.html` in a browser, or upload the folder to GitHub Pages / Netlify / any web host.
-
+## Website
+https://subhasishdas06.github.io/portfolio/
 ## Pages
 | File | Content |
 |---|---|
@@ -17,15 +18,6 @@ Static HTML/CSS/JS. No build tools needed — open `index.html` in a browser, or
 | `blog/welcome.html` | First post |
 | `blog/post-template.html` | Template for new posts (not indexed) |
 | `404.html` | Not-found page |
-
-## Adding a new blog post
-1. Copy `blog/post-template.html` to `blog/my-new-post.html`.
-2. Edit the `<title>`, description, headline, category, date and content (instructions are in the file). Delete the `<meta name="robots" content="noindex">` line.
-3. Open `assets/js/posts.js` and add an entry at the top of the list (use `status: "published"`). It then appears automatically on the blog page and in the home page "From the blog" section.
-4. Optional cover image: put it in `assets/images/` and add `cover: "assets/images/your-image.jpg"` to the entry.
-
-Entries marked `status: "upcoming"` show a "Coming soon" badge — edit or remove the sample ones in `posts.js`.
-
 ## Notes
 - Light/dark theme follows the visitor's system setting and is remembered after toggling.
 - Colours, fonts and spacing are CSS variables at the top of `assets/css/style.css`.
